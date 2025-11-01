@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Magdalena Herrera</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        .contact-info {
+            background-color: #f8f9fa;
+            padding: 20px 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-item svg {
+            width: 18px;
+            height: 18px;
+            fill: #667eea;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #667eea;
+            font-weight: 600;
+        }
+
+        .section-content {
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #e0e0e0;
+        }
+
+        .experience-item:hover, .education-item:hover {
+            border-left-color: #667eea;
+            transition: border-left-color 0.3s;
+        }
+
+        .job-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .company {
+            font-weight: 600;
+            color: #764ba2;
+            margin-bottom: 5px;
+        }
+
+        .period {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+
+        .responsibilities {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .responsibilities li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 8px;
+            color: #555;
+        }
+
+        .responsibilities li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-item {
+            background-color: #f8f9fa;
+            padding: 12px 18px;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+            margin-top: 10px;
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 20px;
+            }
+            .contact-info {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Magdalena Herrera</h1>
+            <p>Estudiante de Ingeniería en Informática | Experiencia en Atención al Cliente</p>
+        </div>
+
+        <div class="contact-info">
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                <span>herreramagdalena87@gmail.com</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                <span>2324-590249</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                <span>Mercedes, Buenos Aires</span>
+            </div>
+            <div class="contact-item">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                <span>19 años</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Perfil Profesional</h2>
+                <div class="section-content">
+                    <p>Estudiante de Ingeniería en Informática con sólida experiencia en atención al cliente y trabajo en equipo. Cuento con formación en economía y contabilidad, además de experiencia práctica en el sector gastronómico. Busco integrarme a un equipo de supermercado donde pueda aportar mis habilidades de atención al público, organización y compromiso con la excelencia en el servicio.</p>
+                    <div class="highlight">
+                        <strong>✓ Disponibilidad Full Time</strong> | Orientada al cliente | Responsable y proactiva
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Experiencia Laboral</h2>
+                <div class="section-content">
+                    <div class="experience-item">
+                        <div class="job-title">Moza</div>
+                        <div class="company">Bar El Irlandés - Mercedes, Buenos Aires</div>
+                        <ul class="responsibilities">
+                            <li>Atención directa al público con enfoque en la satisfacción del cliente</li>
+                            <li>Gestión eficiente de pedidos y cierre de servicio</li>
+                            <li>Fajinado, armado de mesas y recepción de clientes</li>
+                            <li>Manejo profesional de quejas y reclamos con buena disposición</li>
+                            <li>Trabajo en equipo en ambiente de alta demanda</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="job-title">Servicio de Moza y Bachera - Eventos</div>
+                        <div class="company">Altos de Mercedes y La Quinta - Mercedes, Buenos Aires</div>
+                        <ul class="responsibilities">
+                            <li>Recepción y atención personalizada de invitados en eventos</li>
+                            <li>Asistencia en mesas y organización del espacio</li>
+                            <li>Observación proactiva hacia las necesidades de los clientes</li>
+                            <li>Coordinación con equipo de trabajo para garantizar el éxito del evento</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="job-title">Pasantía Educativa</div>
+                        <div class="company">Fábrica San Martín - Mercedes, Buenos Aires</div>
+                        <ul class="responsibilities">
+                            <li>Aprendizaje sobre sistemas operativos industriales</li>
+                            <li>Capacitación con ingenieros sobre procesos y organización</li>
+                            <li>Comprensión de la logística y funcionamiento de una planta industrial</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Educación</h2>
+                <div class="section-content">
+                    <div class="education-item">
+                        <div class="job-title">Ingeniería en Informática</div>
+                        <div class="company">Universidad de Buenos Aires (UBA)</div>
+                        <div class="period">2025 - Actualidad</div>
+                    </div>
+
+                    <div class="education-item">
+                        <div class="job-title">Bachiller en Economía y Contabilidad</div>
+                        <div class="company">Colegio Integral Santa María - Mercedes, Buenos Aires</div>
+                        <div class="period">2019 - 2024</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Competencias y Habilidades</h2>
+                <div class="section-content">
+                    <div class="skills-grid">
+                        <div class="skill-item">✓ Atención al cliente</div>
+                        <div class="skill-item">✓ Trabajo en equipo</div>
+                        <div class="skill-item">✓ Organización y orden</div>
+                        <div class="skill-item">✓ Gestión de pedidos</div>
+                        <div class="skill-item">✓ Resolución de conflictos</div>
+                        <div class="skill-item">✓ Adaptabilidad</div>
+                        <div class="skill-item">✓ Responsabilidad</div>
+                        <div class="skill-item">✓ Proactividad</div>
+                        <div class="skill-item">✓ Conocimientos contables</div>
+                        <div class="skill-item">✓ Manejo de caja (experiencia)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Información Adicional</h2>
+                <div class="section-content">
+                    <ul class="responsibilities">
+                        <li><strong>Disponibilidad:</strong> Full Time (tiempo completo)</li>
+                        <li><strong>Residencia:</strong> Mercedes, Buenos Aires</li>
+                        <li><strong>Movilidad:</strong> Disponibilidad para trabajar en diferentes turnos</li>
+                        <li><strong>Referencias:</strong> Disponibles a solicitud</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
